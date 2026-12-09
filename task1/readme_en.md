@@ -5,7 +5,7 @@ Transcribe Mandarin recordings with a Hugging Face transformers Whisper model, r
 
 ## Method
 - Audio: 7 self-recorded erhua probe sentences
-- Script: `transcribe.py` (written by Codex, run and reviewed by me)
+- Script: `transcribe.py` 
 - Metric: character error rate (CER), computed after stripping punctuation, aggregated at corpus level
 
 ## Result
